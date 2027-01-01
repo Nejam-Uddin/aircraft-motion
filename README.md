@@ -8,6 +8,10 @@ Hand-defined image coordinates and apparent speed for three intervals, including
 
 The track moves 10 pixels between frames 1 and 3. At 30 frames/s that gives 150 px/s after accounting for the missing frame.
 
+### Experiment
+
+**Irregular timestamps.** Feed [timestamped track centres](sample.csv) to the CSV processor as a positional file argument. It computes speed per ID from elapsed seconds and restarts after a gap longer than one second. Blank values mean unavailable. These are illustrative positions. Run `python study.py` to reproduce [the recorded output](study.csv).
+
 ### Example output
 
 ~~~text
@@ -35,7 +39,7 @@ For local inference install ultralytics and opencv-python in a separate environm
 
 ### Verification and limits
 
-The [test suite](test_main.py) passed 3 checks locally. The [example](example.txt) comes from [main.py](main.py) with its default inputs.
+The [test suite](test_main.py) passed 5 checks locally. The [example](example.txt) comes from [main.py](main.py) with its default inputs.
 
 Image motion includes camera movement. A fixed multiplier cannot establish airspeed. The demo tests the geometry only. Model weights, training data and videos are excluded.
 
