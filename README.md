@@ -2,6 +2,8 @@
 
 How far does a tracked aircraft move across a video frame?
 
+![Frame 2 is missing. The ten-pixel displacement from frame 1 to 3 gives 150 pixels per second.](preview.svg)
+
 The track moves 10 pixels between frames 1 and 3. At 30 frames/s that gives 150 px/s after accounting for the missing frame.
 
 ### Example output
